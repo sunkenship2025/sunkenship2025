@@ -59,7 +59,7 @@ Git • Docker • Linux • Postman • GitHub
 
 ## Find Me
 
-* LinkedIn: your-linkedin
+* LinkedIn: [My linkedin](https://www.linkedin.com/in/saipranav-ch-3659b1184/)
 * Email: [saipranav.me@gmail.com](mailto:saipranav.me@gmail.com)
 
 Currently learning, building, and looking for difficult problems worth solving.
