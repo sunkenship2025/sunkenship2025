@@ -1,65 +1,83 @@
 # Hi, I'm Sai Pranav Reddy 👋
 
-Computer Science & AI student at Mahindra University, interested in building intelligent systems, scalable software, and practical machine learning solutions.
+Computer Science & Artificial Intelligence student at Mahindra University, passionate about building AI-powered software, scalable backend systems, and products that solve real-world problems.
 
-## What I'm Working On
+## What I'm Building
 
-* Machine Learning & AI Systems
-* Backend Engineering with FastAPI and Node.js
-* Applied Research in ML and Data Science
-* Large-scale Data Processing Pipelines
-* Software Engineering & System Design
+- AI Agents & LLM Applications
+- Computer Vision & Edge AI
+- Backend Systems with FastAPI & Node.js
+- Multi-tenant SaaS Platforms
+- Retrieval-Augmented Generation (RAG)
+- Distributed Systems & Developer Tools
 
 ## Experience
 
+### AI/ML Intern @ AirFi
+
+Working on computer vision systems for passenger detection, occupancy estimation, and edge AI deployments across public transportation. Focused on improving real-world model performance and production AI pipelines.
+
 ### Data Science Intern @ Colruyt Group India
 
-Built production-grade machine learning pipelines for customer ranking and marketing analytics.
+Built machine learning pipelines for customer ranking, feature engineering, and marketing analytics while collaborating with business and data teams.
 
 ### Research Intern @ University of Hamburg
 
-Worked on large-scale sensor data processing, experimentation, and applied machine learning research.
+Developed large-scale sensor data processing pipelines and experimented with classical ML and deep learning models for applied AI research.
 
-## Tech I Use
+## Tech Stack
 
 ### Languages
 
-Python • Java • C • C++ • SQL • TypeScript
+Python • TypeScript • JavaScript • SQL • Java
 
-### Machine Learning
+### AI & Machine Learning
 
-PyTorch • TensorFlow • Scikit-Learn • Pandas • NumPy
+PyTorch • TensorFlow • Scikit-Learn • Pandas • NumPy • LangChain • RAG • Vector Search
 
 ### Backend
 
-FastAPI • Flask • Node.js • REST APIs
+FastAPI • Node.js • Flask • REST APIs
 
 ### Databases
 
-PostgreSQL • MySQL • SQLite • MongoDB
+PostgreSQL • MongoDB • MySQL • Qdrant • FAISS
 
-### Tools
+### Cloud & Tools
 
-Git • Docker • Linux • Postman • GitHub
+Docker • AWS • Linux • Git • CI/CD • Postman
 
-## Areas of Interest
+## Interests
 
-* Machine Learning Engineering
-* Artificial Intelligence
-* Backend Systems
-* Data Science
-* Distributed Systems
-* Software Architecture
+- Artificial Intelligence
+- Machine Learning Engineering
+- Backend Infrastructure
+- Computer Vision
+- Distributed Systems
+- Software Architecture
+
+## Projects
+
+Currently building AI products spanning:
+
+- Healthcare Intelligence Platform
+- Document Intelligence Systems
+- AI Agents & Knowledge Retrieval
+- Developer Productivity Tools
 
 ## Achievements
 
-🏆 1st Prize – Blockchain Hackathon
+🏆 State-Level Blockchain Hackathon Winner
 
-🏆 Centific Residential Hackathon – Top 200 out of 130,000 participants
+🏆 ISRO Bharatiya Antariksha Hackathon Shortlist
 
-## Find Me
+🌟 Open Source Contributor at BizzAI (Orion AI Community)
 
-* LinkedIn: [My linkedin](https://www.linkedin.com/in/saipranav-ch-3659b1184/)
-* Email: [saipranav.me@gmail.com](mailto:saipranav.me@gmail.com)
+## Connect
 
-Currently learning, building, and looking for difficult problems worth solving.
+- LinkedIn: https://www.linkedin.com/in/saipranav-ch-3659b1184/
+- Email: saipranav.me@gmail.com
+
+---
+
+*"I enjoy building software where AI meets real-world engineering."*
